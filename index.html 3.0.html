@@ -1,0 +1,321 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3 N 1</title>
+</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height:1.6;
+    background:#f5f5f5;
+    color:#333;
+}
+
+/* Navigation */
+nav{
+    background:#111;
+    padding:15px 0;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ffd700;
+}
+
+/* Hero Section */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.hero-content p{
+    font-size:1.3rem;
+}
+
+/* Sections */
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2.5rem;
+    color:#222;
+}
+
+/* About */
+.about{
+    background:white;
+}
+
+.about p{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    font-size:1.1rem;
+}
+
+/* Interests */
+.interests{
+    background:#111;
+    color:white;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    color:#333;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+/* Contact */
+.contact{
+    background:white;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:5px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    background:#111;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#333;
+}
+
+/* Footer */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Mobile */
+@media(max-width:768px){
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#About">About</a></li>
+        <li><a href="#Foods">Foods</a></li>
+        <li><a href="#Contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <div class="hero-content">
+        <h1>3 N 1</h1>
+        <p> We accept Food Package, Bilao orders, and Letchon</p>
+    </div>
+</header>
+
+<section id="About" class="about">
+    <h2 class="section-title">About Us</h2>
+    <p>
+        We are a food business that accepts food package, bilao orders, and lechon.
+         We are committed to providing delicious and high-quality meals for all occasions. 
+         Whether you're planning a family gathering, a corporate event, or a special celebration,
+         we have a variety of menu options to suit your needs. We are dedicated to ensuring 
+         that every dish is prepared with care.For our location, we are located in Poblacion Ibabao Loay, Bohol
+          and for further inquiries, please
+          click the contact section below. We look forward to serving you and making your events 
+           memorable with our tasty offerings!
+    </p>
+
+</section>
+
+<section id="Foods" class="Foods">
+    <h2 class="section-title">Our Menu</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="cat.jpg" alt="Reading Books">
+            <div class="card-content">
+                <h3> Just a cat </h3>
+                <p>
+                    i love me friends
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="cat shock.jpg" alt="Music">
+            <div class="card-content">
+                <h3> Cool cat </h3>
+                <p>
+                    me shock because i find me amazing secret.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="cat laugh.jpg" alt="Anime">
+            <div class="card-content">
+                <h3>Smiling hehe</h3>
+                <p>
+                    friends funny i laugh.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="cat flirt.jpg" alt="Anime">
+            <div class="card-content">
+                <h3> F boi cat </h3>
+                <p>
+                   SUPPP .
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="smile.jpg" alt="Anime">
+            <div class="card-content">
+                <h3> Smile retard
+                <p>
+                   SUPPP .
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="cool.jpg" alt="Anime">
+            <div class="card-content">
+                <h3> Cool af </h3>
+                <p>
+                   Nigaa cool
+                </p>
+            </div>
+        </div>
+
+
+
+    </div>
+</section>
+
+<section id="Contact" class="Contact">
+    <h2 class="section-title">Contact Us</h2>
+
+    <form>
+        <label>Name</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Message</label>
+        <textarea rows="5" placeholder="Write your message here..."></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 3 N 1. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+```
